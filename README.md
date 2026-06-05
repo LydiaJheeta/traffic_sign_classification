@@ -13,7 +13,7 @@ The project included:
 
 ## Results
 
-- Test Accuracy: XX%
+- Test Accuracy: 93%
 - Framework: PyTorch
 
 ## Technologies

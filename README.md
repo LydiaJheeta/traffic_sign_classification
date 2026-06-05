@@ -2,24 +2,23 @@
 
 ## Overview
 
-Developed and trained a Convolutional Neural Network (CNN) in PyTorch for traffic sign classification.
+Developed a custom image classification pipeline in PyTorch for street sign recognition.
 
 The project included:
-- Data preprocessing and augmentation
-- CNN architecture design
+- Custom Dataset and DataLoader implementation
+- Image preprocessing and augmentation
+- CNN architecture design and training
 - Hyperparameter tuning
-- Model evaluation
-- Confusion matrix analysis
-
-## Results
-
-- Test Accuracy: 93%
-- Framework: PyTorch
+- Model evaluation and confusion matrix analysis
+- OpenCV-based image handling
 
 ## Technologies
 
 - Python
 - PyTorch
+- Torchvision
+- OpenCV
 - NumPy
-- Matplotlib
 - Scikit-learn
+- Matplotlib
+- Seaborn
